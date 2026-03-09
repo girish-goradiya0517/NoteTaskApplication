@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">NotesTaskApplication</string>
+
+    <string name="str_add_note">Add Note</string>
+    <string name="str_update_note">Update Note</string>
+    <string name="str_no_data">No Data</string>
+    <string name="str_no_note">No Notes available</string>
+
+    <string name="str_note_name">Title</string>
+    <string name="str_note_desc">Description</string>
+    <string name="str_note_error_title">Note Error</string>
+    <string name="str_generic_error">Error</string>
+    <string name="str_note_title_validation">Please Add Note title</string>
+    <string name="str_note_desc_validation">Please Add Note Description</string>
+    <string name="str_note_added_message">Note added successfully</string>
+    <string name="str_failed_to_add_employee">Failed to add employee</string>
+    <string name="str_note_updated_successfully">Note updated successfully</string>
+    <string name="str_note_deleted_successfully">Note deleted successfully</string>
+</resources>
